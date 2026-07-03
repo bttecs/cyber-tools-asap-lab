@@ -1,0 +1,7 @@
+reports/output/
+*.pcapng
+*.pcap
+*.nessus
+*.csv
+*.html
+.DS_Store
